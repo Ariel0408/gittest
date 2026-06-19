@@ -1,2 +1,2 @@
 print("slave")
-print('我已經改了檔案')
+print('很開心學習新的東西')
